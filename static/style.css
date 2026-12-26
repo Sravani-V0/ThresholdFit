@@ -1,0 +1,235 @@
+
+/* =========================================
+   THRESHOLDFIT - PROFESSIONAL DASHBOARD
+   ========================================= */
+
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #172554, #1e40af);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 17px;
+    color: #dbeafe;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Input Card */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+    margin-top: 18px;
+    color: #334155;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Calculate Button */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Results Section */
+#result {
+    margin-top: 25px;
+}
+
+/* Result Card */
+.result-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.result-card h2 {
+    color: #334155;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.result-card h1 {
+    color: #16a34a;
+    font-size: 40px;
+    margin: 12px 0;
+}
+
+.result-card h3 {
+    color: #1e40af;
+    font-size: 19px;
+    margin: 18px 0 12px;
+}
+
+.result-card p {
+    color: #475569;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+/* Horizontal Lines */
+.result-card hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
+
+/* Graph Containers */
+.result-card canvas {
+    display: block;
+    width: 100% !important;
+    max-height: 400px;
+    margin: 20px 0;
+}
+
+/* First Graph - Feasibility Checks */
+#comparisonChart {
+    width: 100%;
+}
+
+/* Second Graph - Execution Time */
+#timeChart {
+    width: 100%;
+}
+
+/* Final Result */
+.result-card strong {
+    color: #166534;
+}
+
+/* Error Messages */
+#result > p {
+    color: #dc2626;
+    background: #fef2f2;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Loading Message */
+#result h3 {
+    color: #2563eb;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .result-card {
+        padding: 18px;
+    }
+
+    .result-card h1 {
+        font-size: 32px;
+    }
+
+    .result-card h3 {
+        font-size: 17px;
+    }
+
+    .result-card canvas {
+        max-height: 300px;
+    }
+}
