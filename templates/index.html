@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ThresholdFit - Logistics Capacity Optimizer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ThresholdFit</h1>
+        <p>Smart Logistics Capacity Optimizer</p>
+    </header>
+
+    <main>
+
+        <!-- Input Section -->
+        <section class="input-section">
+
+            <h2>Enter Shipping Details</h2>
+
+            <label for="weights">Package Weights (kg)</label>
+
+            <input
+                type="text"
+                id="weights"
+                placeholder="Example: 10,20,30,40,50"
+                required
+            >
+
+            <label for="days">Number of Days</label>
+
+            <input
+                type="number"
+                id="days"
+                placeholder="Enter number of days"
+                min="1"
+                required
+            >
+
+            <button onclick="optimize()">
+                Optimize Capacity
+            </button>
+
+        </section>
+
+        <!-- Results and Graphs are displayed here by JavaScript -->
+        <section id="result" class="result-section"></section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>ThresholdFit - Smart Logistics Capacity Optimizer</p>
+        <p>Comparing Linear Search and Binary Search Algorithms</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
